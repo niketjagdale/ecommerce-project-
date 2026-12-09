@@ -1,0 +1,11 @@
+
+let cartCount = 0;
+
+function addToCart() {
+    cartCount++;
+
+    document.getElementById("cart").innerText = cartCount;
+
+    console.log("Product added to cart!");
+}
+
