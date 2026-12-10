@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
         - name: ecommerce
-          image: ACCOUNT_ID.dkr.ecr.ap-south-1.amazonaws.com/ecommerce:v1
+          image: 382187823287.dkr.ecr.ap-south-1.amazonaws.com/ecommerce:v1
           imagePullPolicy: Always
 
           ports:
